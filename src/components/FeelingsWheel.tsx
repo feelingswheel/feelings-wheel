@@ -18,15 +18,16 @@ const FeelingsWheel: React.FC = () => {
             emphasis: {
                 focus: 'ancestor',
             },
+            nodeClick: false, // Disable the default expand/collapse behavior
         },
         tooltip: {
             trigger: 'item',
             formatter: function (params: any) {
                 const data = params.data;
                 if (data.definition) {
-                    return `<strong>${data.name}</strong><br/>${data.definition}<br/><small>Click to view dictionary definition</small>`;
+                    return `<strong>${data.name}</strong><br/>${data.definition}<br/>`;
                 }
-                return `<strong>${data.name}</strong><br/><small>Click to view dictionary definition</small>`;
+                return `<strong>${data.name}</strong><br/>`;
             }
         },
     };
