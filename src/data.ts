@@ -6,6 +6,9 @@ export interface FeelingNode {
     name: string;
     value?: number; // 'value' is optional, for the final leaves of the tree (needed for chart sizing)
     definition?: string; // 'definition' is optional, for the final leaves of the tree (used for descriptions)
+    itemStyle?: {
+        color?: string; // Optional color for the item
+    };
     children?: FeelingNode[]; // 'children' is optional, for the branches
 }
 
@@ -14,6 +17,9 @@ export const feelingsData: FeelingNode[] = [
     {
         name: 'Happy',
         definition: 'Feeling or showing pleasure or contentment',
+        itemStyle: {
+            color: '#FFD700' // Golden yellow for happiness
+        },
         children: [
             {
                 name: 'Proud',
@@ -34,6 +40,9 @@ export const feelingsData: FeelingNode[] = [
     {
         name: 'Sad',
         definition: 'Feeling or showing sorrow and unhappiness',
+        itemStyle: {
+            color: '#4169E1' // Royal blue for sadness
+        },
         children: [
             {
                 name: 'Lonely',
@@ -53,6 +62,9 @@ export const feelingsData: FeelingNode[] = [
     {
         name: 'Angry',
         definition: 'Feeling or showing strong annoyance or displeasure',
+        itemStyle: {
+            color: '#DC143C' // Crimson red for anger
+        },
         children: [
             {
                 name: 'Hostile',
