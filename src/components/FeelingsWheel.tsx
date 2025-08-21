@@ -3,7 +3,8 @@
 import React from 'react';
 import ReactECharts from 'echarts-for-react';
 import type { EChartsOption } from 'echarts'; // Import the type for ECharts options
-import { feelingsData } from '../data'; // Import our typed data
+// import { feelingsData } from '../data'; // Import our typed data
+import { feelingsData } from '../data_full'; // Import our typed data
 
 const FeelingsWheel: React.FC = () => {
     // Give our configuration object the 'EChartsOption' type
@@ -11,7 +12,7 @@ const FeelingsWheel: React.FC = () => {
         series: {
             type: 'sunburst',
             data: feelingsData,
-            radius: [0, '95%'],
+            radius: [0, '100%'],
             label: {
                 rotate: 'radial',
             },

@@ -1,0 +1,410 @@
+// src/data.ts
+
+// Define the structure of a single node in our wheel.
+// A node can have children, making this a recursive type.
+export interface FeelingNode {
+    name: string;
+    value?: number; // 'value' is optional, for the final leaves of the tree (needed for chart sizing)
+    definition?: string; // 'definition' is optional, for the final leaves of the tree (used for descriptions)
+    itemStyle?: {
+        color?: string; // Optional color for the item
+    };
+    children?: FeelingNode[]; // 'children' is optional, for the branches
+}
+
+// Our data, now strongly typed as an array of FeelingNode.
+export const feelingsData: FeelingNode[] = [
+    {
+        name: 'Disgusted',
+        definition: 'Feeling or showing revulsion or strong disapproval',
+        itemStyle: { color: '#40433aff' },
+        children: [
+            {
+                name: 'Disapproving',
+                definition: 'Feeling or showing disapproval',
+                itemStyle: { color: '#40433aff' },
+                value: 1,
+                children: []
+            },
+            {
+                name: 'Disappointed',
+                definition: 'Feeling or showing sadness or displeasure',
+                itemStyle: { color: '#40433aff' },
+                value: 1,
+                children: []
+            },
+            {
+                name: 'Awful',
+                definition: 'Feeling or showing extreme distaste or disgust',
+                itemStyle: { color: '#40433aff' },
+                value: 1,
+                children: []
+            },
+            {
+                name: 'Repelled',
+                definition: 'Feeling or showing strong disapproval or distaste',
+                itemStyle: { color: '#40433aff' },
+                value: 1,
+                children: []
+            },
+        ]
+    },
+    {
+        name: 'Happy',
+        definition: 'Feeling or showing pleasure or contentment',
+        itemStyle: {
+            color: '#5A8A5A'
+        },
+        children: [
+            {
+                name: 'Playful',
+                definition: 'Feeling or showing lightheartedness and fun',
+                itemStyle: {
+                    color: '#5A8A5A'
+                },
+                value: 1,
+                children: [
+
+                ]
+            }, {
+                name: 'Content',
+                definition: 'Feeling or showing satisfaction and ease',
+                itemStyle: {
+                    color: '#5A8A5A'
+                },
+                value: 1,
+                children: [
+
+                ]
+            }, {
+                name: 'Interested',
+                definition: 'Feeling or showing interest or curiosity',
+                itemStyle: {
+                    color: '#5A8A5A'
+                },
+                value: 1,
+                children: [
+
+                ]
+            }, {
+                name: 'Proud',
+                definition: 'Feeling or showing pride',
+                itemStyle: {
+                    color: '#5A8A5A'
+                },
+                value: 1,
+                children: [
+
+                ]
+            }, {
+                name: 'Accepted',
+                definition: 'Feeling or showing approval or acceptance',
+                itemStyle: {
+                    color: '#5A8A5A'
+                },
+                value: 1,
+                children: [
+
+                ]
+            }, {
+                name: 'Powerful',
+                definition: 'Feeling or showing strength and confidence',
+                itemStyle: {
+                    color: '#5A8A5A'
+                },
+                value: 1,
+                children: [
+
+                ]
+            }, {
+                name: 'Peaceful',
+                definition: 'Feeling or showing peace and tranquility',
+                itemStyle: {
+                    color: '#5A8A5A'
+                },
+                value: 1,
+                children: [
+
+                ]
+            }, {
+                name: 'Trusting',
+                definition: 'Feeling or showing trust in someone or something',
+                itemStyle: {
+                    color: '#5A8A5A'
+                },
+                value: 1,
+                children: [
+
+                ]
+            }, {
+                name: 'Optimistic',
+                definition: 'Feeling or showing hopefulness and confidence about the future',
+                itemStyle: {
+                    color: '#5A8A5A'
+                },
+                value: 1,
+                children: [
+
+                ]
+            },
+        ]
+    },
+    {
+        name: 'Sad',
+        definition: 'Feeling or showing sorrow and unhappiness',
+        itemStyle: {
+            color: '#5B7FA6'
+        },
+        children: [
+            {
+                name: 'Hurt',
+                definition: 'Feeling or showing pain or distress',
+                itemStyle: {
+                    color: '#5B7FA6'
+                },
+                value: 1
+            }, {
+                name: 'Depressed',
+                definition: 'Feeling or showing severe despondency and dejection',
+                itemStyle: {
+                    color: '#5B7FA6'
+                },
+                value: 1
+            }, {
+                name: 'Guilty',
+                definition: 'Feeling or showing remorse or responsibility for a perceived offense',
+                itemStyle: {
+                    color: '#5B7FA6'
+                },
+                value: 1
+            }, {
+                name: 'Despair',
+                definition: 'Feeling or showing the loss of hope',
+                itemStyle: {
+                    color: '#5B7FA6'
+                },
+                value: 1
+            }, {
+                name: 'Vulnerable',
+                definition: 'Feeling exposed to the possibility of being attacked or harmed, either physically or emotionally',
+                itemStyle: {
+                    color: '#5B7FA6'
+                },
+                value: 1
+            }, {
+                name: 'Lonely',
+                definition: 'Feeling sad because one has no friends or company',
+                itemStyle: {
+                    color: '#5B7FA6'
+                },
+                value: 1
+            },
+        ]
+    },
+    {
+        name: 'Angry',
+        definition: 'Feeling or showing strong annoyance or displeasure',
+        itemStyle: {
+            color: '#A85454'
+        },
+        children: [
+            {
+                name: 'Let Down',
+                definition: 'Feeling disappointed or betrayed',
+                itemStyle: {
+                    color: '#A85454'
+                },
+                value: 1
+            }, {
+                name: 'Humiliated',
+                definition: 'Feeling ashamed or embarrassed',
+                itemStyle: {
+                    color: '#A85454'
+                },
+                value: 1
+            }, {
+                name: 'Bitter',
+                definition: 'Feeling or showing a strong dislike or resentment',
+                itemStyle: {
+                    color: '#A85454'
+                },
+                value: 1
+            }, {
+                name: 'Mad',
+                definition: 'Feeling angry or annoyed',
+                itemStyle: {
+                    color: '#A85454'
+                },
+                value: 1
+            }, {
+                name: 'Aggressive',
+                definition: 'Feeling or showing a readiness to attack or confront',
+                itemStyle: {
+                    color: '#A85454'
+                },
+                value: 1
+            }, {
+                name: 'Frustrated',
+                definition: 'Feeling or showing distress and annoyance resulting from an inability to change or achieve something',
+                itemStyle: {
+                    color: '#A85454'
+                },
+                value: 1
+            }, {
+                name: 'Distant',
+                definition: 'Feeling or showing a lack of interest or involvement',
+                itemStyle: {
+                    color: '#A85454'
+                },
+                value: 1
+            }, {
+                name: 'Critical',
+                definition: 'Expressing adverse or disapproving comments or judgments',
+                itemStyle: {
+                    color: '#A85454'
+                },
+                value: 1
+            },
+        ]
+    },
+    {
+        name: 'Fearful',
+        definition: 'Feeling afraid or anxious about something',
+        itemStyle: {
+
+            color: '#B8860B'
+        },
+        children: [
+            {
+                name: 'Scared',
+                definition: 'Feeling frightened or worried',
+                itemStyle: {
+
+                    color: '#B8860B'
+                },
+                value: 1
+            }, {
+                name: 'Anxious',
+                definition: 'Feeling worried or uneasy about something',
+                itemStyle: {
+
+                    color: '#B8860B'
+                },
+                value: 1
+            }, {
+                name: 'Insecure',
+                definition: 'Feeling uncertain or anxious about oneself',
+                itemStyle: {
+
+                    color: '#B8860B'
+                },
+                value: 1
+            }, {
+                name: 'Weak',
+                definition: 'Feeling fragile or lacking strength',
+                itemStyle: {
+
+                    color: '#B8860B'
+                },
+                value: 1
+            }, {
+                name: 'Rejected',
+                definition: 'Feeling unwanted or not accepted',
+                itemStyle: {
+
+                    color: '#B8860B'
+                },
+                value: 1
+            }, {
+                name: 'Threatened',
+                definition: 'Feeling afraid or anxious about something',
+                itemStyle: {
+
+                    color: '#B8860B'
+                },
+                value: 1
+            },
+        ]
+    },
+
+    {
+        name: 'Bad',
+        definition: 'Feeling or showing disapproval or disappointment',
+        itemStyle: {
+            color: '#6B5B4A'
+        },
+        children: [
+            {
+                name: 'Bored',
+                definition: 'Feeling weary and impatient because one is unoccupied or lacks interest in one’s current activity',
+                itemStyle: {
+                    color: '#6B5B4A'
+                },
+                value: 1
+            },
+            {
+                name: 'Busy',
+                definition: 'Feeling or showing an excessive amount of activity or engagement',
+                itemStyle: {
+                    color: '#6B5B4A'
+                },
+                value: 1
+            },
+            {
+                name: 'Stressed',
+                definition: 'Feeling or showing mental or emotional strain',
+                itemStyle: {
+                    color: '#6B5B4A'
+                },
+                value: 1
+            },
+            {
+                name: 'Tired',
+                definition: 'Feeling weary or in need of rest',
+                itemStyle: {
+                    color: '#6B5B4A'
+                },
+                value: 1
+            },
+        ]
+    },
+
+    {
+        name: 'Surprised',
+        definition: 'Feeling shocked or taken aback by something unexpected',
+        itemStyle: {
+            color: '#6B5B95'
+        },
+        children: [
+            {
+                name: 'Startled',
+                definition: 'Feeling shocked or surprised',
+                itemStyle: {
+                    color: '#6B5B95'
+                },
+                value: 1
+            }, {
+                name: 'Confused',
+                definition: 'Feeling unable to think clearly or understand something',
+                itemStyle: {
+                    color: '#6B5B95'
+                },
+                value: 1
+            }, {
+                name: 'Amazed',
+                definition: 'Feeling great surprise or wonder',
+                itemStyle: {
+                    color: '#6B5B95'
+                },
+                value: 1
+            }, {
+                name: 'Excited',
+                definition: 'Feeling very enthusiastic and eager',
+                itemStyle: {
+                    color: '#6B5B95'
+                },
+                value: 1
+            },
+        ]
+    },
+];

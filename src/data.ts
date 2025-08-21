@@ -18,7 +18,7 @@ export const feelingsData: FeelingNode[] = [
         name: 'Happy',
         definition: 'Feeling or showing pleasure or contentment',
         itemStyle: {
-            color: '#FFD700' // Golden yellow for happiness
+            color: '#5A8A5A' // Muted green for happiness and growth
         },
         children: [
             {
@@ -41,7 +41,7 @@ export const feelingsData: FeelingNode[] = [
         name: 'Sad',
         definition: 'Feeling or showing sorrow and unhappiness',
         itemStyle: {
-            color: '#4169E1' // Royal blue for sadness
+            color: '#5B7FA6' // Muted blue-gray for sadness
         },
         children: [
             {
@@ -63,7 +63,7 @@ export const feelingsData: FeelingNode[] = [
         name: 'Angry',
         definition: 'Feeling or showing strong annoyance or displeasure',
         itemStyle: {
-            color: '#DC143C' // Crimson red for anger
+            color: '#A85454' // Muted red for anger
         },
         children: [
             {
