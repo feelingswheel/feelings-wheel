@@ -23,6 +23,7 @@ export const feelingsData: FeelingNode[] = [
             },
             {
                 name: 'Optimistic',
+                definition: 'Hopeful and confident about the future',
                 children: [
                     { name: 'Hopeful', value: 1, definition: 'Having confidence about the future' },
                     { name: 'Inspired', value: 1, definition: 'Feeling motivated and creative' }
@@ -32,9 +33,11 @@ export const feelingsData: FeelingNode[] = [
     },
     {
         name: 'Sad',
+        definition: 'Feeling or showing sorrow and unhappiness',
         children: [
             {
                 name: 'Lonely',
+                definition: 'Feeling sad because of lack of friends or company',
                 children: [
                     { name: 'Isolated', value: 1, definition: 'Feeling cut off and separated from others' },
                     { name: 'Abandoned', value: 1, definition: 'Feeling left behind or deserted' }
@@ -42,19 +45,23 @@ export const feelingsData: FeelingNode[] = [
             },
             {
                 name: 'Guilty',
+                definition: 'Feeling culpable for wrongdoing or failure',
                 children: [{ name: 'Ashamed', value: 1, definition: 'Feeling deep regret and embarrassment' }],
             },
         ],
     },
     {
         name: 'Angry',
+        definition: 'Feeling or showing strong annoyance or displeasure',
         children: [
             {
                 name: 'Hostile',
+                definition: 'Showing aggressive opposition or dislike',
                 children: [{ name: 'Infuriated', value: 1, definition: 'Feeling extremely angry and enraged' }],
             },
             {
                 name: 'Frustrated',
+                definition: 'Feeling annoyed as a result of being unable to achieve something',
                 children: [{ name: 'Annoyed', value: 1, definition: 'Feeling mildly irritated or bothered' }],
             },
         ],
