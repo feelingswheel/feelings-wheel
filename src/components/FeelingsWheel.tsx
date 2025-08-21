@@ -24,14 +24,23 @@ const FeelingsWheel: React.FC = () => {
             formatter: function (params: any) {
                 const data = params.data;
                 if (data.definition) {
-                    return `<strong>${data.name}</strong><br/>${data.definition}`;
+                    return `<strong>${data.name}</strong><br/>${data.definition}<br/><small>Click to view dictionary definition</small>`;
                 }
-                return `<strong>${data.name}</strong>`;
+                return `<strong>${data.name}</strong><br/><small>Click to view dictionary definition</small>`;
             }
         },
     };
 
-    return <ReactECharts option={option} style={{ height: '80vh', width: '100%' }} />;
+    // Handle click events to open dictionary
+    const onEvents = {
+        click: (params: any) => {
+            const word = params.data.name.toLowerCase();
+            const url = `https://www.merriam-webster.com/dictionary/${word}`;
+            window.open(url, '_blank');
+        }
+    };
+
+    return <ReactECharts option={option} onEvents={onEvents} style={{ height: '80vh', width: '100%' }} />;
 };
 
 export default FeelingsWheel;
