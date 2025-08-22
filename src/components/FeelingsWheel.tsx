@@ -1,6 +1,6 @@
 // src/components/FeelingsWheel.tsx
 
-import React, { useState } from 'react';
+import React, { useState, useMemo, useCallback } from 'react';
 import ReactECharts from 'echarts-for-react';
 import type { EChartsOption } from 'echarts';
 import Modal from 'react-modal';
@@ -82,8 +82,8 @@ const FeelingsWheel: React.FC = () => {
         setShowComments(!showComments);
     };
 
-    // Give our configuration object the 'EChartsOption' type
-    const option: EChartsOption = {
+    // Memoize the chart options to prevent re-renders
+    const option: EChartsOption = useMemo(() => ({
         series: {
             type: 'sunburst',
             data: feelingsData,
@@ -106,15 +106,18 @@ const FeelingsWheel: React.FC = () => {
                 return `<strong>${data.name}</strong><br/>`;
             }
         },
-    };
+    }), []);
 
-    // Handle click events to open modal
-    const onEvents = {
+    // Memoize the event handlers to prevent re-renders
+    const onEvents = useMemo(() => ({
         click: (params: any) => {
             const emotionData = params.data;
             openModal(emotionData);
         }
-    };
+    }), []);
+
+    // Memoize the chart style to prevent re-renders
+    const chartStyle = useMemo(() => ({ height: '90vh', width: '90vh' }), []);
 
     const modalStyles = {
         overlay: {
@@ -143,7 +146,7 @@ const FeelingsWheel: React.FC = () => {
 
     return (
         <>
-            <ReactECharts option={option} onEvents={onEvents} style={{ height: '90vh', width: '90vh' }} />
+            <ReactECharts option={option} onEvents={onEvents} style={chartStyle} />
 
             <Modal
                 isOpen={modalIsOpen}
