@@ -78,7 +78,7 @@ const FeelingsWheel: React.FC = () => {
             border: 'none',
             padding: '0',
             overflow: 'hidden',
-            backgroundColor: 'white',
+            backgroundColor: '#242424',
             boxShadow: '0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)',
         },
     };
@@ -102,21 +102,21 @@ const FeelingsWheel: React.FC = () => {
 
                         {/* Right side - Content */}
                         <div className="w-2/3 p-8 flex flex-col justify-between">
-                            <div className="flex-1">
-                                <h2 className="text-3xl font-bold text-gray-800 mb-4 capitalize">
+                            <div className="flex-1 flex flex-col justify-center">
+                                <h2 className="text-3xl font-bold text-white mb-4 capitalize">
                                     {selectedEmotion.name}
                                 </h2>
 
                                 <div className="mb-6">
-                                    <h3 className="text-lg font-semibold text-gray-700 mb-2">Definition</h3>
-                                    <p className="text-gray-600 leading-relaxed">
+                                    <h3 className="text-lg font-semibold text-gray-300 mb-2">Definition</h3>
+                                    <p className="text-gray-400 leading-relaxed">
                                         {selectedEmotion.definition || 'No definition available.'}
                                     </p>
                                 </div>
 
                                 <div className="mb-6">
-                                    <h3 className="text-lg font-semibold text-gray-700 mb-2">Personal Story</h3>
-                                    <p className="text-gray-600 leading-relaxed">
+                                    <h3 className="text-lg font-semibold text-gray-300 mb-2">Personal Story</h3>
+                                    <p className="text-gray-400 leading-relaxed">
                                         {selectedEmotion.personalDescription || 'No personal story available yet. This is where you can add your own insights and experiences about this emotion.'}
                                     </p>
                                 </div>
@@ -124,10 +124,10 @@ const FeelingsWheel: React.FC = () => {
 
                             {/* Bottom buttons */}
                             <div className="flex justify-end space-x-3 mt-6">
-                                <button className="px-6 py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-gray-300 transition-colors">
+                                <button className="px-6 py-2 bg-gray-600 text-gray-200 rounded-lg hover:bg-gray-500 transition-colors">
                                     Edit Story
                                 </button>
-                                <button className="px-6 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600 transition-colors">
+                                <button className="px-6 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors">
                                     Save Note
                                 </button>
                             </div>
