@@ -480,56 +480,185 @@ export const feelingsData: FeelingNode[] = [
                 itemStyle: {
                     color: '#A85454'
                 },
-                value: 1
+
+                children: [
+                    {
+                        name: 'Betrayed',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#A85454'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Resentful',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#A85454'
+                        },
+                        value: 1
+                    }
+                ]
             }, {
                 name: 'Humiliated',
-                definition: 'Feeling ashamed or embarrassed',
+                definition: '...',
                 itemStyle: {
                     color: '#A85454'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Disrespected',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#A85454'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Ridiculed',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#A85454'
+                        },
+                        value: 1
+                    }
+                ]
             }, {
                 name: 'Bitter',
-                definition: 'Feeling or showing a strong dislike or resentment',
+                definition: '...',
                 itemStyle: {
                     color: '#A85454'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Indignant',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#A85454'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Violated',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#A85454'
+                        },
+                        value: 1
+                    }
+                ]
             }, {
                 name: 'Mad',
                 definition: 'Feeling angry or annoyed',
                 itemStyle: {
                     color: '#A85454'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Furious',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#A85454'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Jealous',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#A85454'
+                        },
+                        value: 1
+                    }
+                ]
             }, {
                 name: 'Aggressive',
                 definition: 'Feeling or showing a readiness to attack or confront',
                 itemStyle: {
                     color: '#A85454'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Provoked',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#A85454'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Hostile',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#A85454'
+                        },
+                        value: 1
+                    }
+                ]
             }, {
                 name: 'Frustrated',
                 definition: 'Feeling or showing distress and annoyance resulting from an inability to change or achieve something',
                 itemStyle: {
                     color: '#A85454'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Infuriated',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#A85454'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Annoyed',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#A85454'
+                        },
+                        value: 1
+                    }
+                ]
             }, {
                 name: 'Distant',
                 definition: 'Feeling or showing a lack of interest or involvement',
                 itemStyle: {
                     color: '#A85454'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Withdrawn',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#A85454'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Numb',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#A85454'
+                        },
+                        value: 1
+                    }
+                ]
             }, {
                 name: 'Critical',
                 definition: 'Expressing adverse or disapproving comments or judgments',
                 itemStyle: {
                     color: '#A85454'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Sceptical',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#A85454'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Dismissive',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#A85454'
+                        },
+                        value: 1
+                    }
+                ]
             },
         ]
     },
