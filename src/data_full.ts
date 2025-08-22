@@ -352,7 +352,25 @@ export const feelingsData: FeelingNode[] = [
 
                     color: '#B8860B'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Overwhelmed',
+                        definition: 'Feeling unable to defend oneself or act effectively',
+                        itemStyle: {
+
+                            color: '#B8860B'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Worried',
+                        definition: 'Feeling anxious or concerned about something',
+                        itemStyle: {
+
+                            color: '#B8860B'
+                        },
+                        value: 1
+                    },
+                ]
             }, {
                 name: 'Insecure',
                 definition: 'Feeling uncertain or anxious about oneself',
@@ -360,7 +378,25 @@ export const feelingsData: FeelingNode[] = [
 
                     color: '#B8860B'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Inadequate',
+                        definition: 'Feeling insufficient or not good enough',
+                        itemStyle: {
+
+                            color: '#B8860B'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Inferior',
+                        definition: 'Feeling less important or not as good as others',
+                        itemStyle: {
+
+                            color: '#B8860B'
+                        },
+                        value: 1
+                    },
+                ]
             }, {
                 name: 'Weak',
                 definition: 'Feeling fragile or lacking strength',
@@ -368,7 +404,25 @@ export const feelingsData: FeelingNode[] = [
 
                     color: '#B8860B'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Worthless',
+                        definition: 'Feeling without value or importance',
+                        itemStyle: {
+
+                            color: '#B8860B'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Insignificant',
+                        definition: 'Feeling unimportant or not valued',
+                        itemStyle: {
+
+                            color: '#B8860B'
+                        },
+                        value: 1
+                    },
+                ]
             }, {
                 name: 'Rejected',
                 definition: 'Feeling unwanted or not accepted',
@@ -376,7 +430,25 @@ export const feelingsData: FeelingNode[] = [
 
                     color: '#B8860B'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Excluded',
+                        definition: 'Feeling left out or not included',
+                        itemStyle: {
+
+                            color: '#B8860B'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Persecuted',
+                        definition: 'Feeling attacked or harassed',
+                        itemStyle: {
+
+                            color: '#B8860B'
+                        },
+                        value: 1
+                    },
+                ]
             }, {
                 name: 'Threatened',
                 definition: 'Feeling afraid or anxious about something',
@@ -384,7 +456,25 @@ export const feelingsData: FeelingNode[] = [
 
                     color: '#B8860B'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Nervous',
+                        definition: 'Feeling anxious or apprehensive',
+                        itemStyle: {
+
+                            color: '#B8860B'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Exposed',
+                        definition: 'Feeling vulnerable or at risk',
+                        itemStyle: {
+
+                            color: '#B8860B'
+                        },
+                        value: 1
+                    },
+                ]
             },
         ]
     },
