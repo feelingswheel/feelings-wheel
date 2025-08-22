@@ -492,7 +492,25 @@ export const feelingsData: FeelingNode[] = [
                 itemStyle: {
                     color: '#6B5B4A'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Indifferent',
+                        definition: 'Feeling no interest or concern',
+                        itemStyle: {
+
+                            color: '#6B5B4A'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Apathetic',
+                        definition: 'Feeling disinterested or unconcerned',
+                        itemStyle: {
+
+                            color: '#6B5B4A'
+                        },
+                        value: 1
+                    },
+                ]
             },
             {
                 name: 'Busy',
@@ -500,7 +518,25 @@ export const feelingsData: FeelingNode[] = [
                 itemStyle: {
                     color: '#6B5B4A'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Pressured',
+                        definition: 'Feeling pressured or overwhelmed',
+                        itemStyle: {
+
+                            color: '#6B5B4A'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Rushed',
+                        definition: 'Feeling hurried or pressed for time',
+                        itemStyle: {
+
+                            color: '#6B5B4A'
+                        },
+                        value: 1
+                    },
+                ]
             },
             {
                 name: 'Stressed',
@@ -508,7 +544,25 @@ export const feelingsData: FeelingNode[] = [
                 itemStyle: {
                     color: '#6B5B4A'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Overwhelmed',
+                        definition: 'Feeling unable to cope or manage',
+                        itemStyle: {
+
+                            color: '#6B5B4A'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Out of control',
+                        definition: 'Feeling unable to manage or regulate',
+                        itemStyle: {
+
+                            color: '#6B5B4A'
+                        },
+                        value: 1
+                    },
+                ]
             },
             {
                 name: 'Tired',
@@ -516,7 +570,25 @@ export const feelingsData: FeelingNode[] = [
                 itemStyle: {
                     color: '#6B5B4A'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Sleepy',
+                        definition: 'Feeling drowsy or in need of sleep',
+                        itemStyle: {
+
+                            color: '#6B5B4A'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Unfocused',
+                        definition: 'Feeling unable to concentrate or focus',
+                        itemStyle: {
+
+                            color: '#6B5B4A'
+                        },
+                        value: 1
+                    },
+                ]
             },
         ]
     },
