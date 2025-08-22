@@ -206,42 +206,138 @@ export const feelingsData: FeelingNode[] = [
                 itemStyle: {
                     color: '#5B7FA6'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Embarrassed',
+                        definition: 'Feeling self-conscious or ashamed',
+                        itemStyle: {
+                            color: '#5B7FA6'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Disappointed',
+                        definition: 'Feeling sad or displeased because something has not happened or been as good as expected',
+                        itemStyle: {
+                            color: '#5B7FA6'
+                        },
+                        value: 1
+                    }
+                ]
             }, {
                 name: 'Depressed',
                 definition: 'Feeling or showing severe despondency and dejection',
                 itemStyle: {
                     color: '#5B7FA6'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Inferior',
+                        definition: 'Feeling lower in status or quality than others',
+                        itemStyle: {
+                            color: '#5B7FA6'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Empty',
+                        definition: 'Feeling a lack of meaning or purpose',
+                        itemStyle: {
+                            color: '#5B7FA6'
+                        },
+                        value: 1
+                    }
+                ]
             }, {
                 name: 'Guilty',
                 definition: 'Feeling or showing remorse or responsibility for a perceived offense',
                 itemStyle: {
                     color: '#5B7FA6'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Ashamed',
+                        definition: 'Feeling self-conscious or ashamed',
+                        itemStyle: {
+                            color: '#5B7FA6'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Remorseful',
+                        definition: 'Feeling regret or guilt for a wrong committed',
+                        itemStyle: {
+                            color: '#5B7FA6'
+                        },
+                        value: 1
+                    }
+                ]
             }, {
                 name: 'Despair',
                 definition: 'Feeling or showing the loss of hope',
                 itemStyle: {
                     color: '#5B7FA6'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Powerless',
+                        definition: 'Feeling unable to control or influence events',
+                        itemStyle: {
+                            color: '#5B7FA6'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Grief',
+                        definition: 'Feeling intense sorrow, especially due to loss',
+                        itemStyle: {
+                            color: '#5B7FA6'
+                        },
+                        value: 1
+                    }
+                ]
             }, {
                 name: 'Vulnerable',
                 definition: 'Feeling exposed to the possibility of being attacked or harmed, either physically or emotionally',
                 itemStyle: {
                     color: '#5B7FA6'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Fragile',
+                        definition: 'Feeling delicate and easily broken or damaged',
+                        itemStyle: {
+                            color: '#5B7FA6'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Victimised',
+                        definition: 'Feeling targeted or persecuted',
+                        itemStyle: {
+                            color: '#5B7FA6'
+                        },
+                        value: 1
+                    }
+                ]
             }, {
                 name: 'Lonely',
                 definition: 'Feeling sad because one has no friends or company',
                 itemStyle: {
                     color: '#5B7FA6'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Isolated',
+                        definition: 'Feeling separated from others, lacking social connections',
+                        itemStyle: {
+                            color: '#5B7FA6'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Abandoned',
+                        definition: 'Feeling sad because one has no friends or company',
+                        itemStyle: {
+                            color: '#5B7FA6'
+                        },
+                        value: 1
+                    }
+                ]
             },
         ]
     },
