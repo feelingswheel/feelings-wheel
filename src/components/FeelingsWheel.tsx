@@ -4,7 +4,7 @@ import React from 'react';
 import ReactECharts from 'echarts-for-react';
 import type { EChartsOption } from 'echarts'; // Import the type for ECharts options
 // import { feelingsData } from '../data'; // Import our typed data
-import { feelingsData } from '../data_full'; // Import our typed data
+import { feelingsData } from '../data'; // Import our typed data
 
 const FeelingsWheel: React.FC = () => {
     // Give our configuration object the 'EChartsOption' type
@@ -35,6 +35,7 @@ const FeelingsWheel: React.FC = () => {
 
     // Handle click events to open dictionary
     const onEvents = {
+        // TODO: This must show a popup of the emotion with the description, definition from an open API and a personal description
         click: (params: any) => {
             const word = params.data.name.toLowerCase();
             const url = `https://www.merriam-webster.com/dictionary/${word}`;
@@ -42,7 +43,7 @@ const FeelingsWheel: React.FC = () => {
         }
     };
 
-    return <ReactECharts option={option} onEvents={onEvents} style={{ height: '80vh', width: '100%' }} />;
+    return <ReactECharts option={option} onEvents={onEvents} style={{ height: '90vh', width: '90vh' }} />;
 };
 
 export default FeelingsWheel;
