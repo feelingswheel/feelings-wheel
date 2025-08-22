@@ -23,29 +23,73 @@ export const feelingsData: FeelingNode[] = [
                 name: 'Disapproving',
                 definition: 'Feeling or showing disapproval',
                 itemStyle: { color: '#40433aff' },
-                value: 1,
-                children: []
+                children: [
+                    {
+                        name: 'Judgmental',
+                        definition: 'Feeling or showing a critical attitude',
+                        itemStyle: { color: '#40433aff' },
+                        value: 1,
+                    }, {
+                        name: 'Embarrassed',
+                        definition: 'Feeling or showing embarrassment',
+                        itemStyle: { color: '#40433aff' },
+                        value: 1,
+                    },
+                ]
             },
             {
                 name: 'Disappointed',
                 definition: 'Feeling or showing sadness or displeasure',
                 itemStyle: { color: '#40433aff' },
-                value: 1,
-                children: []
+                children: [
+                    {
+                        name: 'Appalled',
+                        definition: 'Feeling or showing shock or dismay',
+                        itemStyle: { color: '#40433aff' },
+                        value: 1,
+                    }, {
+                        name: 'Revolted',
+                        definition: 'Feeling or showing strong dislike or disgust',
+                        itemStyle: { color: '#40433aff' },
+                        value: 1,
+                    },
+                ]
             },
             {
                 name: 'Awful',
                 definition: 'Feeling or showing extreme distaste or disgust',
                 itemStyle: { color: '#40433aff' },
-                value: 1,
-                children: []
+                children: [
+                    {
+                        name: 'Nauseated',
+                        definition: 'Feeling or showing a strong dislike or disgust',
+                        itemStyle: { color: '#40433aff' },
+                        value: 1,
+                    }, {
+                        name: 'Detestable',
+                        definition: 'Feeling or showing strong dislike or disgust',
+                        itemStyle: { color: '#40433aff' },
+                        value: 1,
+                    },
+                ]
             },
             {
                 name: 'Repelled',
                 definition: 'Feeling or showing strong disapproval or distaste',
                 itemStyle: { color: '#40433aff' },
-                value: 1,
-                children: []
+                children: [
+                    {
+                        name: 'Horrified',
+                        definition: 'Feeling or showing horror',
+                        itemStyle: { color: '#40433aff' },
+                        value: 1,
+                    }, {
+                        name: 'Hesitant',
+                        definition: 'Feeling or showing uncertainty or indecision',
+                        itemStyle: { color: '#40433aff' },
+                        value: 1,
+                    },
+                ]
             },
         ]
     },
@@ -282,7 +326,25 @@ export const feelingsData: FeelingNode[] = [
 
                     color: '#B8860B'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Helpless',
+                        definition: 'Feeling unable to defend oneself or act effectively',
+                        itemStyle: {
+
+                            color: '#B8860B'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Frightened',
+                        definition: 'Feeling scared or afraid',
+                        itemStyle: {
+
+                            color: '#B8860B'
+                        },
+                        value: 1
+                    },
+                ]
             }, {
                 name: 'Anxious',
                 definition: 'Feeling worried or uneasy about something',
