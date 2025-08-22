@@ -104,6 +104,7 @@ export const feelingsData: FeelingNode[] = [
             {
                 name: 'Playful',
                 definition: 'Feeling or showing lightheartedness and fun',
+                personalDescription: 'When you are giggling slightly along with wanting to do something fun and child-like',
                 itemStyle: {
                     color: '#5A8A5A'
                 },
