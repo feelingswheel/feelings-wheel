@@ -606,28 +606,92 @@ export const feelingsData: FeelingNode[] = [
                 itemStyle: {
                     color: '#6B5B95'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Shocked',
+                        definition: 'Feeling very surprised or taken aback',
+                        itemStyle: {
+                            color: '#6B5B95'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Dismayed',
+                        definition: 'Feeling distressed or disappointed',
+                        itemStyle: {
+                            color: '#6B5B95'
+                        },
+                        value: 1
+                    }
+                ]
             }, {
                 name: 'Confused',
                 definition: 'Feeling unable to think clearly or understand something',
                 itemStyle: {
                     color: '#6B5B95'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Disillusioned',
+                        definition: 'Feeling disappointed or let down',
+                        itemStyle: {
+                            color: '#6B5B95'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Perplexed',
+                        definition: 'Feeling confused or baffled',
+                        itemStyle: {
+                            color: '#6B5B95'
+                        },
+                        value: 1
+                    }
+                ]
             }, {
                 name: 'Amazed',
                 definition: 'Feeling great surprise or wonder',
                 itemStyle: {
                     color: '#6B5B95'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Astonished',
+                        definition: 'Feeling very surprised or impressed',
+                        itemStyle: {
+                            color: '#6B5B95'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Awe',
+                        definition: 'Feeling a mix of wonder and reverence',
+                        itemStyle: {
+                            color: '#6B5B95'
+                        },
+                        value: 1
+                    }
+                ]
             }, {
                 name: 'Excited',
                 definition: 'Feeling very enthusiastic and eager',
                 itemStyle: {
                     color: '#6B5B95'
                 },
-                value: 1
+                children: [
+                    {
+                        name: 'Eager',
+                        definition: 'Feeling very enthusiastic and excited',
+                        itemStyle: {
+                            color: '#6B5B95'
+                        },
+                        value: 1
+                    }, {
+                        name: 'Energetic',
+                        definition: 'Feeling very active and lively',
+                        itemStyle: {
+                            color: '#6B5B95'
+                        },
+                        value: 1
+                    }
+                ]
             },
         ]
     },
