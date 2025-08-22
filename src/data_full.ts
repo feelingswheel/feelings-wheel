@@ -106,9 +106,23 @@ export const feelingsData: FeelingNode[] = [
                 itemStyle: {
                     color: '#5A8A5A'
                 },
-                value: 1,
                 children: [
 
+                    {
+                        name: 'Aroused',
+                        definition: 'Feeling or showing sexual excitement',
+                        itemStyle: {
+                            color: '#5A8A5A'
+                        },
+                        value: 1,
+                    }, {
+                        name: 'Cheeky',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#5A8A5A'
+                        },
+                        value: 1,
+                    },
                 ]
             }, {
                 name: 'Content',
@@ -116,9 +130,23 @@ export const feelingsData: FeelingNode[] = [
                 itemStyle: {
                     color: '#5A8A5A'
                 },
-                value: 1,
                 children: [
 
+                    {
+                        name: 'Free',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#5A8A5A'
+                        },
+                        value: 1,
+                    }, {
+                        name: 'Joyful',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#5A8A5A'
+                        },
+                        value: 1,
+                    },
                 ]
             }, {
                 name: 'Interested',
@@ -126,9 +154,23 @@ export const feelingsData: FeelingNode[] = [
                 itemStyle: {
                     color: '#5A8A5A'
                 },
-                value: 1,
                 children: [
 
+                    {
+                        name: 'Curious',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#5A8A5A'
+                        },
+                        value: 1,
+                    }, {
+                        name: 'Inquisitive',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#5A8A5A'
+                        },
+                        value: 1,
+                    },
                 ]
             }, {
                 name: 'Proud',
@@ -136,9 +178,23 @@ export const feelingsData: FeelingNode[] = [
                 itemStyle: {
                     color: '#5A8A5A'
                 },
-                value: 1,
                 children: [
 
+                    {
+                        name: 'Successful',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#5A8A5A'
+                        },
+                        value: 1,
+                    }, {
+                        name: 'Confident',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#5A8A5A'
+                        },
+                        value: 1,
+                    },
                 ]
             }, {
                 name: 'Accepted',
@@ -146,9 +202,23 @@ export const feelingsData: FeelingNode[] = [
                 itemStyle: {
                     color: '#5A8A5A'
                 },
-                value: 1,
                 children: [
 
+                    {
+                        name: 'Respected',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#5A8A5A'
+                        },
+                        value: 1,
+                    }, {
+                        name: 'Valued',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#5A8A5A'
+                        },
+                        value: 1,
+                    },
                 ]
             }, {
                 name: 'Powerful',
@@ -156,9 +226,23 @@ export const feelingsData: FeelingNode[] = [
                 itemStyle: {
                     color: '#5A8A5A'
                 },
-                value: 1,
                 children: [
 
+                    {
+                        name: 'Courageous',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#5A8A5A'
+                        },
+                        value: 1,
+                    }, {
+                        name: 'Creative',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#5A8A5A'
+                        },
+                        value: 1,
+                    },
                 ]
             }, {
                 name: 'Peaceful',
@@ -166,9 +250,23 @@ export const feelingsData: FeelingNode[] = [
                 itemStyle: {
                     color: '#5A8A5A'
                 },
-                value: 1,
                 children: [
 
+                    {
+                        name: 'Loving',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#5A8A5A'
+                        },
+                        value: 1,
+                    }, {
+                        name: 'Thankful',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#5A8A5A'
+                        },
+                        value: 1,
+                    },
                 ]
             }, {
                 name: 'Trusting',
@@ -176,9 +274,23 @@ export const feelingsData: FeelingNode[] = [
                 itemStyle: {
                     color: '#5A8A5A'
                 },
-                value: 1,
                 children: [
 
+                    {
+                        name: 'Sensitive',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#5A8A5A'
+                        },
+                        value: 1,
+                    }, {
+                        name: 'Intimate',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#5A8A5A'
+                        },
+                        value: 1,
+                    },
                 ]
             }, {
                 name: 'Optimistic',
@@ -186,9 +298,23 @@ export const feelingsData: FeelingNode[] = [
                 itemStyle: {
                     color: '#5A8A5A'
                 },
-                value: 1,
                 children: [
 
+                    {
+                        name: 'Hopeful',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#5A8A5A'
+                        },
+                        value: 1,
+                    }, {
+                        name: 'Inspired',
+                        definition: '...',
+                        itemStyle: {
+                            color: '#5A8A5A'
+                        },
+                        value: 1,
+                    },
                 ]
             },
         ]
