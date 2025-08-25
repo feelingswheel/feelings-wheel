@@ -185,13 +185,14 @@ const FeelingsWheel: React.FC = () => {
                                 </div>
 
                                 {/* Bottom buttons */}
-                                <div className="flex justify-end space-x-3 mt-6">
-                                    <button className="px-6 py-2 bg-gray-600 text-gray-200 rounded-lg hover:bg-gray-500 transition-colors">
+                                <div className="flex justify-end mt-6">
+                                    <button className="mr-2 mb-2 mt-2 ml-2 px-6 py-2 bg-gray-600 text-gray-200 rounded-lg hover:bg-gray-500 transition-colors" style={{ margin: '0.5rem' }}>
                                         Edit Story
                                     </button>
                                     <button
                                         onClick={toggleComments}
-                                        className="px-6 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors"
+                                        className="mr-2 mb-2 mt-2 ml-2 px-6 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors"
+                                        style={{ margin: '0.5rem' }}
                                     >
                                         {showComments ? 'Hide Comments' : 'Show Comments'}
                                     </button>
@@ -202,22 +203,24 @@ const FeelingsWheel: React.FC = () => {
                         {/* Comments Section */}
                         {showComments && (
                             <div className="border-t border-gray-600 p-6 bg-gray-800">
-                                <h3 className="text-lg font-semibold text-white mb-4">Comments</h3>
+                                <h3 className="text-lg font-semibold text-white" style={{ marginLeft: '0.5rem' }}>Comments</h3>
 
                                 {/* Add Comment */}
-                                <div className="mb-4">
+                                <div className="mb-4" style={{ marginLeft: '0.5rem' }}>
                                     <div className="flex space-x-2">
                                         <textarea
                                             value={newComment}
                                             onChange={(e) => setNewComment(e.target.value)}
                                             placeholder="Add a comment..."
                                             className="flex-1 p-3 bg-gray-700 text-white rounded-lg resize-none border border-gray-600 focus:border-blue-500 focus:outline-none"
-                                            rows={3}
+                                            rows={1}
+                                            style={{ fontSize: '16px' }}
                                         />
                                         <button
                                             onClick={addComment}
                                             disabled={!newComment.trim()}
                                             className="px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700 disabled:bg-gray-600 disabled:cursor-not-allowed transition-colors self-start"
+                                            style={{ margin: '0.5rem' }}
                                         >
                                             Save
                                         </button>
@@ -225,27 +228,36 @@ const FeelingsWheel: React.FC = () => {
                                 </div>
 
                                 {/* Comments List */}
-                                <div className="max-h-48 overflow-y-auto space-y-3">
+                                <div
+                                    className="space-y-3 overflow-y-auto"
+                                    style={{
+                                        maxHeight: comments.length > 2 ? '200px' : 'auto',
+                                        minHeight: comments.length > 0 ? '100px' : 'auto',
+                                        margin: '0.5rem'
+                                    }}
+                                >
                                     {comments.length === 0 ? (
                                         <p className="text-gray-400 text-center py-4">No comments yet. Add one above!</p>
                                     ) : (
-                                        comments.map((comment) => (
-                                            <div key={comment.id} className="bg-gray-700 p-4 rounded-lg">
-                                                <div className="flex justify-between items-start mb-2">
-                                                    <span className="text-sm text-gray-400">
+                                        comments
+                                            .sort((a, b) => new Date(b.timestamp).getTime() - new Date(a.timestamp).getTime())
+                                            .map((comment) => (
+                                                <div key={comment.id} className="bg-gray-700 p-4 rounded-lg" style={{ margin: '0.5rem' }}>
+                                                    <span className="text-sm text-gray-400 font-bold" style={{ fontStyle: 'bold' }}>
                                                         {comment.timestamp.toLocaleString()}
                                                     </span>
-                                                    <button
-                                                        onClick={() => deleteComment(comment.id)}
-                                                        className="text-red-400 hover:text-red-300 transition-colors"
-                                                        title="Delete comment"
-                                                    >
-                                                        <Trash2 size={16} />
-                                                    </button>
+                                                    <div className="flex justify-between items-start">
+                                                        <p className="text-white whitespace-pre-wrap">{comment.text}</p>
+                                                        <button
+                                                            onClick={() => deleteComment(comment.id)}
+                                                            className="text-red-400 hover:text-red-300 transition-colors"
+                                                            title="Delete comment"
+                                                        >
+                                                            <Trash2 size={18} />
+                                                        </button>
+                                                    </div>
                                                 </div>
-                                                <p className="text-white whitespace-pre-wrap">{comment.text}</p>
-                                            </div>
-                                        ))
+                                            ))
                                     )}
                                 </div>
                             </div>
