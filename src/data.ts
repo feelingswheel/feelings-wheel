@@ -17,22 +17,26 @@ export interface FeelingNode {
 export const feelingsData: FeelingNode[] = [
     {
         name: 'Disgusted',
-        definition: 'Feeling or showing revulsion or strong disapproval',
+        definition: 'A strong feeling of revulsion or profound disapproval.',
+        personalDescription: 'TODO',
         itemStyle: { color: '#40433aff' },
         children: [
             {
                 name: 'Disapproving',
-                definition: 'Feeling or showing disapproval',
+                definition: 'Holding an unfavorable opinion.',
+                personalDescription: 'TODO',
                 itemStyle: { color: '#40433aff' },
                 children: [
                     {
                         name: 'Judgmental',
-                        definition: 'Feeling or showing a critical attitude',
+                        definition: 'Displaying an overly critical point of view.',
+                        personalDescription: 'TODO',
                         itemStyle: { color: '#40433aff' },
                         value: 1,
                     }, {
                         name: 'Embarrassed',
-                        definition: 'Feeling or showing embarrassment',
+                        definition: 'Feeling awkward, self-conscious, or ashamed.',
+                        personalDescription: 'TODO',
                         itemStyle: { color: '#40433aff' },
                         value: 1,
                     },
@@ -40,17 +44,20 @@ export const feelingsData: FeelingNode[] = [
             },
             {
                 name: 'Disappointed',
-                definition: 'Feeling or showing sadness or displeasure',
+                definition: 'Sadness from the non-fulfillment of one\'s hopes.',
+                personalDescription: 'TODO',
                 itemStyle: { color: '#40433aff' },
                 children: [
                     {
                         name: 'Appalled',
-                        definition: 'Feeling or showing shock or dismay',
+                        definition: 'Greatly dismayed or horrified.',
+                        personalDescription: 'TODO',
                         itemStyle: { color: '#40433aff' },
                         value: 1,
                     }, {
                         name: 'Revolted',
-                        definition: 'Feeling or showing strong dislike or disgust',
+                        definition: 'Feeling intense disgust.',
+                        personalDescription: 'TODO',
                         itemStyle: { color: '#40433aff' },
                         value: 1,
                     },
@@ -58,17 +65,20 @@ export const feelingsData: FeelingNode[] = [
             },
             {
                 name: 'Awful',
-                definition: 'Feeling or showing extreme distaste or disgust',
+                definition: 'Experiencing extreme revulsion.',
+                personalDescription: 'TODO',
                 itemStyle: { color: '#40433aff' },
                 children: [
                     {
                         name: 'Nauseated',
-                        definition: 'Feeling or showing a strong dislike or disgust',
+                        definition: 'Feeling sick with an inclination to vomit.',
+                        personalDescription: 'TODO',
                         itemStyle: { color: '#40433aff' },
                         value: 1,
                     }, {
                         name: 'Detestable',
-                        definition: 'Feeling or showing strong dislike or disgust',
+                        definition: 'Deserving intense dislike; hateful.',
+                        personalDescription: 'TODO',
                         itemStyle: { color: '#40433aff' },
                         value: 1,
                     },
@@ -76,17 +86,20 @@ export const feelingsData: FeelingNode[] = [
             },
             {
                 name: 'Repelled',
-                definition: 'Feeling or showing strong disapproval or distaste',
+                definition: 'Driven away by intense disgust.',
+                personalDescription: 'TODO',
                 itemStyle: { color: '#40433aff' },
                 children: [
                     {
                         name: 'Horrified',
-                        definition: 'Feeling or showing horror',
+                        definition: 'Filled with intense fear, shock, or disgust.',
+                        personalDescription: 'TODO',
                         itemStyle: { color: '#40433aff' },
                         value: 1,
                     }, {
                         name: 'Hesitant',
-                        definition: 'Feeling or showing uncertainty or indecision',
+                        definition: 'Tentative, unsure, or slow in acting or speaking.',
+                        personalDescription: 'TODO',
                         itemStyle: { color: '#40433aff' },
                         value: 1,
                     },
@@ -96,30 +109,32 @@ export const feelingsData: FeelingNode[] = [
     },
     {
         name: 'Happy',
-        definition: 'Feeling or showing pleasure or contentment',
+        definition: 'A sense of pleasure, contentment, or joy.',
+        personalDescription: 'TODO',
         itemStyle: {
             color: '#5A8A5A'
         },
         children: [
             {
                 name: 'Playful',
-                definition: 'Feeling or showing lightheartedness and fun',
-                personalDescription: 'When you are giggling slightly along with wanting to do something fun and child-like',
+                definition: 'Fond of games and amusement; lighthearted.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#5A8A5A'
                 },
                 children: [
-
                     {
                         name: 'Aroused',
-                        definition: 'Feeling or showing sexual excitement',
+                        definition: 'Feeling sexual excitement.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5A8A5A'
                         },
                         value: 1,
                     }, {
                         name: 'Cheeky',
-                        definition: '...',
+                        definition: 'Showing a lack of respect in an amusing way.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5A8A5A'
                         },
@@ -128,22 +143,24 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Content',
-                definition: 'Feeling or showing satisfaction and ease',
+                definition: 'In a state of peaceful satisfaction.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#5A8A5A'
                 },
                 children: [
-
                     {
                         name: 'Free',
-                        definition: '...',
+                        definition: 'Able to act or be done as one wishes.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5A8A5A'
                         },
                         value: 1,
                     }, {
                         name: 'Joyful',
-                        definition: '...',
+                        definition: 'Feeling, expressing, or causing great pleasure.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5A8A5A'
                         },
@@ -152,22 +169,24 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Interested',
-                definition: 'Feeling or showing interest or curiosity',
+                definition: 'Showing curiosity or concern about something.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#5A8A5A'
                 },
                 children: [
-
                     {
                         name: 'Curious',
-                        definition: '...',
+                        definition: 'Eager to know or learn something.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5A8A5A'
                         },
                         value: 1,
                     }, {
                         name: 'Inquisitive',
-                        definition: '...',
+                        definition: 'Unduly curious about the affairs of others.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5A8A5A'
                         },
@@ -176,22 +195,24 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Proud',
-                definition: 'Feeling or showing pride',
+                definition: 'Deep pleasure from one\'s own achievements.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#5A8A5A'
                 },
                 children: [
-
                     {
                         name: 'Successful',
-                        definition: '...',
+                        definition: 'Accomplishing a desired aim or result.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5A8A5A'
                         },
                         value: 1,
                     }, {
                         name: 'Confident',
-                        definition: '...',
+                        definition: 'Feeling certain about oneself or a course of action.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5A8A5A'
                         },
@@ -200,22 +221,24 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Accepted',
-                definition: 'Feeling or showing approval or acceptance',
+                definition: 'Feeling welcomed and that one belongs.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#5A8A5A'
                 },
                 children: [
-
                     {
                         name: 'Respected',
-                        definition: '...',
+                        definition: 'Admired for one\'s abilities or qualities.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5A8A5A'
                         },
                         value: 1,
                     }, {
                         name: 'Valued',
-                        definition: '...',
+                        definition: 'Considered important or beneficial; cherished.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5A8A5A'
                         },
@@ -224,22 +247,24 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Powerful',
-                definition: 'Feeling or showing strength and confidence',
+                definition: 'Having great power or strength.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#5A8A5A'
                 },
                 children: [
-
                     {
                         name: 'Courageous',
-                        definition: '...',
+                        definition: 'Possessing bravery to do something that is frightening.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5A8A5A'
                         },
                         value: 1,
                     }, {
                         name: 'Creative',
-                        definition: '...',
+                        definition: 'Feeling imaginative and inventive.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5A8A5A'
                         },
@@ -248,22 +273,24 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Peaceful',
-                definition: 'Feeling or showing peace and tranquility',
+                definition: 'Free from disturbance; tranquil.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#5A8A5A'
                 },
                 children: [
-
                     {
                         name: 'Loving',
-                        definition: '...',
+                        definition: 'Feeling or showing deep affection.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5A8A5A'
                         },
                         value: 1,
                     }, {
                         name: 'Thankful',
-                        definition: '...',
+                        definition: 'Pleased and relieved; expressing gratitude.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5A8A5A'
                         },
@@ -272,22 +299,24 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Trusting',
-                definition: 'Feeling or showing trust in someone or something',
+                definition: 'Believing in the reliability or truth of someone.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#5A8A5A'
                 },
                 children: [
-
                     {
                         name: 'Sensitive',
-                        definition: '...',
+                        definition: 'Having a quick appreciation of others\' feelings.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5A8A5A'
                         },
                         value: 1,
                     }, {
                         name: 'Intimate',
-                        definition: '...',
+                        definition: 'Feeling closely acquainted; familiar and close.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5A8A5A'
                         },
@@ -296,22 +325,24 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Optimistic',
-                definition: 'Feeling or showing hopefulness and confidence about the future',
+                definition: 'Hopeful and confident about the future.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#5A8A5A'
                 },
                 children: [
-
                     {
                         name: 'Hopeful',
-                        definition: '...',
+                        definition: 'Feeling optimism about a future event.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5A8A5A'
                         },
                         value: 1,
                     }, {
                         name: 'Inspired',
-                        definition: '...',
+                        definition: 'Feeling mentally stimulated to do something creative.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5A8A5A'
                         },
@@ -323,28 +354,32 @@ export const feelingsData: FeelingNode[] = [
     },
     {
         name: 'Sad',
-        definition: 'Feeling or showing sorrow and unhappiness',
+        definition: 'Feeling or showing sorrow; unhappy.',
+        personalDescription: 'TODO',
         itemStyle: {
             color: '#5B7FA6'
         },
         children: [
             {
                 name: 'Hurt',
-                definition: 'Feeling or showing pain or distress',
+                definition: 'Feeling emotional pain or distress.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#5B7FA6'
                 },
                 children: [
                     {
                         name: 'Embarrassed',
-                        definition: 'Feeling self-conscious or ashamed',
+                        definition: 'Feeling awkward, self-conscious, or ashamed.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5B7FA6'
                         },
                         value: 1
                     }, {
                         name: 'Disappointed',
-                        definition: 'Feeling sad or displeased because something has not happened or been as good as expected',
+                        definition: 'Sadness from the non-fulfillment of one\'s hopes.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5B7FA6'
                         },
@@ -353,21 +388,24 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Depressed',
-                definition: 'Feeling or showing severe despondency and dejection',
+                definition: 'A state of general unhappiness or despondency.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#5B7FA6'
                 },
                 children: [
                     {
                         name: 'Inferior',
-                        definition: 'Feeling lower in status or quality than others',
+                        definition: 'Feeling lower in rank, status, or quality.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5B7FA6'
                         },
                         value: 1
                     }, {
                         name: 'Empty',
-                        definition: 'Feeling a lack of meaning or purpose',
+                        definition: 'Lacking meaning, purpose, or fulfillment.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5B7FA6'
                         },
@@ -376,21 +414,24 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Guilty',
-                definition: 'Feeling or showing remorse or responsibility for a perceived offense',
+                definition: 'Feeling responsible for a specified wrongdoing.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#5B7FA6'
                 },
                 children: [
                     {
                         name: 'Ashamed',
-                        definition: 'Feeling self-conscious or ashamed',
+                        definition: 'Embarrassed or guilty because of one\'s actions.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5B7FA6'
                         },
                         value: 1
                     }, {
                         name: 'Remorseful',
-                        definition: 'Feeling regret or guilt for a wrong committed',
+                        definition: 'Feeling deep regret or guilt for a wrong committed.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5B7FA6'
                         },
@@ -399,21 +440,24 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Despair',
-                definition: 'Feeling or showing the loss of hope',
+                definition: 'The complete loss or absence of hope.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#5B7FA6'
                 },
                 children: [
                     {
                         name: 'Powerless',
-                        definition: 'Feeling unable to control or influence events',
+                        definition: 'Lacking the ability, strength, or authority to act.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5B7FA6'
                         },
                         value: 1
                     }, {
                         name: 'Grief',
-                        definition: 'Feeling intense sorrow, especially due to loss',
+                        definition: 'Deep sorrow, especially caused by loss.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5B7FA6'
                         },
@@ -422,21 +466,24 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Vulnerable',
-                definition: 'Feeling exposed to the possibility of being attacked or harmed, either physically or emotionally',
+                definition: 'Feeling susceptible to physical or emotional harm.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#5B7FA6'
                 },
                 children: [
                     {
                         name: 'Fragile',
-                        definition: 'Feeling delicate and easily broken or damaged',
+                        definition: 'Feeling easily broken or damaged.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5B7FA6'
                         },
                         value: 1
                     }, {
                         name: 'Victimised',
-                        definition: 'Feeling targeted or persecuted',
+                        definition: 'Feeling singled out for cruel or unjust treatment.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5B7FA6'
                         },
@@ -445,21 +492,24 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Lonely',
-                definition: 'Feeling sad because one has no friends or company',
+                definition: 'Sadness from having no friends or company.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#5B7FA6'
                 },
                 children: [
                     {
                         name: 'Isolated',
-                        definition: 'Feeling separated from others, lacking social connections',
+                        definition: 'Feeling far apart from others.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5B7FA6'
                         },
                         value: 1
                     }, {
                         name: 'Abandoned',
-                        definition: 'Feeling sad because one has no friends or company',
+                        definition: 'Feeling left behind and deserted.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#5B7FA6'
                         },
@@ -471,29 +521,32 @@ export const feelingsData: FeelingNode[] = [
     },
     {
         name: 'Angry',
-        definition: 'Feeling or showing strong annoyance or displeasure',
+        definition: 'A strong feeling of annoyance, displeasure, or hostility.',
+        personalDescription: 'TODO',
         itemStyle: {
             color: '#A85454'
         },
         children: [
             {
                 name: 'Let Down',
-                definition: 'Feeling disappointed or betrayed',
+                definition: 'Disappointment from someone\'s failure to meet expectations.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#A85454'
                 },
-
                 children: [
                     {
                         name: 'Betrayed',
-                        definition: '...',
+                        definition: 'Feeling harmed by the breaking of trust.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#A85454'
                         },
                         value: 1
                     }, {
                         name: 'Resentful',
-                        definition: '...',
+                        definition: 'Feeling bitterness at having been treated unfairly.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#A85454'
                         },
@@ -502,21 +555,24 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Humiliated',
-                definition: '...',
+                definition: 'Feeling ashamed and foolish, especially publicly.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#A85454'
                 },
                 children: [
                     {
                         name: 'Disrespected',
-                        definition: '...',
+                        definition: 'Feeling a lack of due respect.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#A85454'
                         },
                         value: 1
                     }, {
                         name: 'Ridiculed',
-                        definition: '...',
+                        definition: 'Feeling mocked or made fun of.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#A85454'
                         },
@@ -525,21 +581,24 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Bitter',
-                definition: '...',
+                definition: 'Hurt and resentful because of past bad experiences.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#A85454'
                 },
                 children: [
                     {
                         name: 'Indignant',
-                        definition: '...',
+                        definition: 'Anger at perceived unfair treatment.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#A85454'
                         },
                         value: 1
                     }, {
                         name: 'Violated',
-                        definition: '...',
+                        definition: 'Feeling one\'s rights have been transgressed.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#A85454'
                         },
@@ -548,21 +607,24 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Mad',
-                definition: 'Feeling angry or annoyed',
+                definition: 'Very angry.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#A85454'
                 },
                 children: [
                     {
                         name: 'Furious',
-                        definition: '...',
+                        definition: 'Extremely angry.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#A85454'
                         },
                         value: 1
                     }, {
                         name: 'Jealous',
-                        definition: '...',
+                        definition: 'Feeling envy of someone\'s achievements or advantages.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#A85454'
                         },
@@ -571,21 +633,24 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Aggressive',
-                definition: 'Feeling or showing a readiness to attack or confront',
+                definition: 'Ready or likely to attack or confront.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#A85454'
                 },
                 children: [
                     {
                         name: 'Provoked',
-                        definition: '...',
+                        definition: 'Stirred to action or anger.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#A85454'
                         },
                         value: 1
                     }, {
                         name: 'Hostile',
-                        definition: '...',
+                        definition: 'Showing or feeling opposition or dislike; unfriendly.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#A85454'
                         },
@@ -594,21 +659,24 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Frustrated',
-                definition: 'Feeling or showing distress and annoyance resulting from an inability to change or achieve something',
+                definition: 'Upset at being unable to change or achieve something.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#A85454'
                 },
                 children: [
                     {
                         name: 'Infuriated',
-                        definition: '...',
+                        definition: 'Feeling extremely angry and impatient.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#A85454'
                         },
                         value: 1
                     }, {
                         name: 'Annoyed',
-                        definition: '...',
+                        definition: 'Slightly angry; irritated.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#A85454'
                         },
@@ -617,21 +685,24 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Distant',
-                definition: 'Feeling or showing a lack of interest or involvement',
+                definition: 'Emotionally remote and uncommunicative.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#A85454'
                 },
                 children: [
                     {
                         name: 'Withdrawn',
-                        definition: '...',
+                        definition: 'Not wanting to communicate with other people.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#A85454'
                         },
                         value: 1
                     }, {
                         name: 'Numb',
-                        definition: '...',
+                        definition: 'Deprived of feeling or responsiveness.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#A85454'
                         },
@@ -640,21 +711,24 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Critical',
-                definition: 'Expressing adverse or disapproving comments or judgments',
+                definition: 'Expressing disapproving comments or judgments.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#A85454'
                 },
                 children: [
                     {
                         name: 'Sceptical',
-                        definition: '...',
+                        definition: 'Having doubts or reservations.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#A85454'
                         },
                         value: 1
                     }, {
                         name: 'Dismissive',
-                        definition: '...',
+                        definition: 'Feeling that something is unworthy of consideration.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#A85454'
                         },
@@ -666,33 +740,33 @@ export const feelingsData: FeelingNode[] = [
     },
     {
         name: 'Fearful',
-        definition: 'Feeling afraid or anxious about something',
+        definition: 'Feeling afraid, anxious, or apprehensive.',
+        personalDescription: 'TODO',
         itemStyle: {
-
             color: '#B8860B'
         },
         children: [
             {
                 name: 'Scared',
-                definition: 'Feeling frightened or worried',
+                definition: 'Feeling fear or worry.',
+                personalDescription: 'TODO',
                 itemStyle: {
-
                     color: '#B8860B'
                 },
                 children: [
                     {
                         name: 'Helpless',
-                        definition: 'Feeling unable to defend oneself or act effectively',
+                        definition: 'Unable to defend oneself or act without help.',
+                        personalDescription: 'TODO',
                         itemStyle: {
-
                             color: '#B8860B'
                         },
                         value: 1
                     }, {
                         name: 'Frightened',
-                        definition: 'Feeling scared or afraid',
+                        definition: 'Afraid or anxious.',
+                        personalDescription: 'TODO',
                         itemStyle: {
-
                             color: '#B8860B'
                         },
                         value: 1
@@ -700,25 +774,25 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Anxious',
-                definition: 'Feeling worried or uneasy about something',
+                definition: 'Worry or unease about an uncertain outcome.',
+                personalDescription: 'TODO',
                 itemStyle: {
-
                     color: '#B8860B'
                 },
                 children: [
                     {
                         name: 'Overwhelmed',
-                        definition: 'Feeling unable to defend oneself or act effectively',
+                        definition: 'Feeling buried beneath an excessive amount of pressure.',
+                        personalDescription: 'TODO',
                         itemStyle: {
-
                             color: '#B8860B'
                         },
                         value: 1
                     }, {
                         name: 'Worried',
-                        definition: 'Feeling anxious or concerned about something',
+                        definition: 'Feeling troubled about actual or potential problems.',
+                        personalDescription: 'TODO',
                         itemStyle: {
-
                             color: '#B8860B'
                         },
                         value: 1
@@ -726,25 +800,25 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Insecure',
-                definition: 'Feeling uncertain or anxious about oneself',
+                definition: 'Lacking confidence; not feeling firm or secure.',
+                personalDescription: 'TODO',
                 itemStyle: {
-
                     color: '#B8860B'
                 },
                 children: [
                     {
                         name: 'Inadequate',
-                        definition: 'Feeling insufficient or not good enough',
+                        definition: 'Lacking the quality or quantity required.',
+                        personalDescription: 'TODO',
                         itemStyle: {
-
                             color: '#B8860B'
                         },
                         value: 1
                     }, {
                         name: 'Inferior',
-                        definition: 'Feeling less important or not as good as others',
+                        definition: 'Feeling lower in rank, status, or quality.',
+                        personalDescription: 'TODO',
                         itemStyle: {
-
                             color: '#B8860B'
                         },
                         value: 1
@@ -752,25 +826,25 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Weak',
-                definition: 'Feeling fragile or lacking strength',
+                definition: 'Lacking physical strength and energy.',
+                personalDescription: 'TODO',
                 itemStyle: {
-
                     color: '#B8860B'
                 },
                 children: [
                     {
                         name: 'Worthless',
-                        definition: 'Feeling without value or importance',
+                        definition: 'Having no real value or use.',
+                        personalDescription: 'TODO',
                         itemStyle: {
-
                             color: '#B8860B'
                         },
                         value: 1
                     }, {
                         name: 'Insignificant',
-                        definition: 'Feeling unimportant or not valued',
+                        definition: 'Too small or unimportant to be worth consideration.',
+                        personalDescription: 'TODO',
                         itemStyle: {
-
                             color: '#B8860B'
                         },
                         value: 1
@@ -778,25 +852,25 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Rejected',
-                definition: 'Feeling unwanted or not accepted',
+                definition: 'Feeling dismissed as inadequate or unwanted.',
+                personalDescription: 'TODO',
                 itemStyle: {
-
                     color: '#B8860B'
                 },
                 children: [
                     {
                         name: 'Excluded',
-                        definition: 'Feeling left out or not included',
+                        definition: 'Feeling denied access to a place, group, or privilege.',
+                        personalDescription: 'TODO',
                         itemStyle: {
-
                             color: '#B8860B'
                         },
                         value: 1
                     }, {
                         name: 'Persecuted',
-                        definition: 'Feeling attacked or harassed',
+                        definition: 'Feeling subjected to hostility and ill-treatment.',
+                        personalDescription: 'TODO',
                         itemStyle: {
-
                             color: '#B8860B'
                         },
                         value: 1
@@ -804,25 +878,25 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Threatened',
-                definition: 'Feeling afraid or anxious about something',
+                definition: 'Feeling vulnerable or at risk.',
+                personalDescription: 'TODO',
                 itemStyle: {
-
                     color: '#B8860B'
                 },
                 children: [
                     {
                         name: 'Nervous',
-                        definition: 'Feeling anxious or apprehensive',
+                        definition: 'Easily agitated or alarmed; anxious.',
+                        personalDescription: 'TODO',
                         itemStyle: {
-
                             color: '#B8860B'
                         },
                         value: 1
                     }, {
                         name: 'Exposed',
-                        definition: 'Feeling vulnerable or at risk',
+                        definition: 'Feeling vulnerable or unprotected.',
+                        personalDescription: 'TODO',
                         itemStyle: {
-
                             color: '#B8860B'
                         },
                         value: 1
@@ -831,34 +905,35 @@ export const feelingsData: FeelingNode[] = [
             },
         ]
     },
-
     {
         name: 'Bad',
-        definition: 'Feeling or showing disapproval or disappointment',
+        definition: 'A general state of being unwell or unhappy.',
+        personalDescription: 'TODO',
         itemStyle: {
             color: '#6B5B4A'
         },
         children: [
             {
                 name: 'Bored',
-                definition: 'Feeling weary and impatient because one is unoccupied or lacks interest in one’s current activity',
+                definition: 'Feeling weary due to lack of interest or occupation.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#6B5B4A'
                 },
                 children: [
                     {
                         name: 'Indifferent',
-                        definition: 'Feeling no interest or concern',
+                        definition: 'Having no particular interest or sympathy; unconcerned.',
+                        personalDescription: 'TODO',
                         itemStyle: {
-
                             color: '#6B5B4A'
                         },
                         value: 1
                     }, {
                         name: 'Apathetic',
-                        definition: 'Feeling disinterested or unconcerned',
+                        definition: 'Showing or feeling no interest, enthusiasm, or concern.',
+                        personalDescription: 'TODO',
                         itemStyle: {
-
                             color: '#6B5B4A'
                         },
                         value: 1
@@ -867,24 +942,25 @@ export const feelingsData: FeelingNode[] = [
             },
             {
                 name: 'Busy',
-                definition: 'Feeling or showing an excessive amount of activity or engagement',
+                definition: 'Having a great deal to do.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#6B5B4A'
                 },
                 children: [
                     {
                         name: 'Pressured',
-                        definition: 'Feeling pressured or overwhelmed',
+                        definition: 'Feeling the stress of persuasion or intimidation.',
+                        personalDescription: 'TODO',
                         itemStyle: {
-
                             color: '#6B5B4A'
                         },
                         value: 1
                     }, {
                         name: 'Rushed',
-                        definition: 'Feeling hurried or pressed for time',
+                        definition: 'Feeling forced to act with excessive haste.',
+                        personalDescription: 'TODO',
                         itemStyle: {
-
                             color: '#6B5B4A'
                         },
                         value: 1
@@ -893,24 +969,25 @@ export const feelingsData: FeelingNode[] = [
             },
             {
                 name: 'Stressed',
-                definition: 'Feeling or showing mental or emotional strain',
+                definition: 'Experiencing mental or emotional strain or tension.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#6B5B4A'
                 },
                 children: [
                     {
                         name: 'Overwhelmed',
-                        definition: 'Feeling unable to cope or manage',
+                        definition: 'Feeling buried beneath an excessive amount of pressure.',
+                        personalDescription: 'TODO',
                         itemStyle: {
-
                             color: '#6B5B4A'
                         },
                         value: 1
                     }, {
                         name: 'Out of control',
-                        definition: 'Feeling unable to manage or regulate',
+                        definition: 'No longer possible to manage.',
+                        personalDescription: 'TODO',
                         itemStyle: {
-
                             color: '#6B5B4A'
                         },
                         value: 1
@@ -919,24 +996,25 @@ export const feelingsData: FeelingNode[] = [
             },
             {
                 name: 'Tired',
-                definition: 'Feeling weary or in need of rest',
+                definition: 'In need of sleep or rest; weary.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#6B5B4A'
                 },
                 children: [
                     {
                         name: 'Sleepy',
-                        definition: 'Feeling drowsy or in need of sleep',
+                        definition: 'Needing or ready for sleep.',
+                        personalDescription: 'TODO',
                         itemStyle: {
-
                             color: '#6B5B4A'
                         },
                         value: 1
                     }, {
                         name: 'Unfocused',
-                        definition: 'Feeling unable to concentrate or focus',
+                        definition: 'Lacking a clear aim or purpose.',
+                        personalDescription: 'TODO',
                         itemStyle: {
-
                             color: '#6B5B4A'
                         },
                         value: 1
@@ -945,31 +1023,34 @@ export const feelingsData: FeelingNode[] = [
             },
         ]
     },
-
     {
         name: 'Surprised',
-        definition: 'Feeling shocked or taken aback by something unexpected',
+        definition: 'Mild astonishment or shock from an unexpected event.',
+        personalDescription: 'TODO',
         itemStyle: {
             color: '#6B5B95'
         },
         children: [
             {
                 name: 'Startled',
-                definition: 'Feeling shocked or surprised',
+                definition: 'Feeling sudden shock or alarm.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#6B5B95'
                 },
                 children: [
                     {
                         name: 'Shocked',
-                        definition: 'Feeling very surprised or taken aback',
+                        definition: 'A sudden upsetting or surprising event.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#6B5B95'
                         },
                         value: 1
                     }, {
                         name: 'Dismayed',
-                        definition: 'Feeling distressed or disappointed',
+                        definition: 'Feeling consternation and distress.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#6B5B95'
                         },
@@ -978,21 +1059,24 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Confused',
-                definition: 'Feeling unable to think clearly or understand something',
+                definition: 'Unable to think clearly or understand something.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#6B5B95'
                 },
                 children: [
                     {
                         name: 'Disillusioned',
-                        definition: 'Feeling disappointed or let down',
+                        definition: 'Disappointed in something one discovers is not as good as believed.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#6B5B95'
                         },
                         value: 1
                     }, {
                         name: 'Perplexed',
-                        definition: 'Feeling confused or baffled',
+                        definition: 'Completely baffled; very puzzled.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#6B5B95'
                         },
@@ -1001,21 +1085,24 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Amazed',
-                definition: 'Feeling great surprise or wonder',
+                definition: 'Filled with great surprise or wonder.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#6B5B95'
                 },
                 children: [
                     {
                         name: 'Astonished',
-                        definition: 'Feeling very surprised or impressed',
+                        definition: 'Greatly surprised or impressed; amazed.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#6B5B95'
                         },
                         value: 1
                     }, {
                         name: 'Awe',
-                        definition: 'Feeling a mix of wonder and reverence',
+                        definition: 'A feeling of reverential respect mixed with fear or wonder.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#6B5B95'
                         },
@@ -1024,21 +1111,24 @@ export const feelingsData: FeelingNode[] = [
                 ]
             }, {
                 name: 'Excited',
-                definition: 'Feeling very enthusiastic and eager',
+                definition: 'Very enthusiastic and eager.',
+                personalDescription: 'TODO',
                 itemStyle: {
                     color: '#6B5B95'
                 },
                 children: [
                     {
                         name: 'Eager',
-                        definition: 'Feeling very enthusiastic and excited',
+                        definition: 'Strongly wanting to do or have something.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#6B5B95'
                         },
                         value: 1
                     }, {
                         name: 'Energetic',
-                        definition: 'Feeling very active and lively',
+                        definition: 'Showing or involving great activity or vitality.',
+                        personalDescription: 'TODO',
                         itemStyle: {
                             color: '#6B5B95'
                         },
